@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-body: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #011a24;
+  --color-ink-soft: #0d1e1e;
+  --color-gold: #c09239;
+  --color-gold-light: #dfae4f;
+  --color-gold-dark: #9f792c;
+  --color-porcelain: #f7f5ef;
+  --shadow-glass: 0 18px 60px rgba(1, 26, 36, 0.09);
+  --shadow-panel: 0 34px 90px rgba(1, 26, 36, 0.16);
+  --shadow-ink: 0 28px 70px rgba(1, 26, 36, 0.28);
+  --shadow-soft: 0 24px 65px rgba(1, 26, 36, 0.08);
+  --shadow-mark: inset 0 1px 0 rgba(255,255,255,.14), 0 12px 32px rgba(1,26,36,.18);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f7f5ef;
+}
+
+a {
+  text-decoration: none;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.bg-grid {
+  background-image:
+    linear-gradient(rgba(1, 26, 36, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(1, 26, 36, 0.08) 1px, transparent 1px);
+  background-size: 74px 74px;
+  mask-image: linear-gradient(to bottom, black 0%, transparent 78%);
+}
+
+.section-kicker {
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #9f792c;
+}
+
+.footer-title {
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(1, 26, 36, 0.52);
+}
+
+.footer-link {
+  display: inline-flex;
+  color: rgba(1, 26, 36, 0.66);
+  font-weight: 650;
+  transition: color 180ms ease, transform 180ms ease;
+}
+
+.footer-link:hover {
+  color: #9f792c;
+  transform: translateX(2px);
+}
+
+.social-link {
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  place-items: center;
+  border-radius: 999px;
+  border: 1px solid rgba(1, 26, 36, 0.1);
+  background: rgba(255, 255, 255, 0.58);
+  color: #011a24;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  transition: transform 180ms ease, border-color 180ms ease, background 180ms ease;
+}
+
+.social-link:hover {
+  transform: translateY(-3px);
+  border-color: rgba(192, 146, 57, 0.5);
+  background: white;
+}
+
+@media (max-width: 640px) {
+  .bg-grid {
+    background-size: 48px 48px;
+  }
+}
